@@ -1,0 +1,1 @@
+Parses git diff streams of captured OFX transaction payloads line by line and exports added amount counters for Prometheus.
